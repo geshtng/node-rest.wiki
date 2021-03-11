@@ -14,6 +14,21 @@ password: <string>
 
 <hr>
 
+### Register
+```http
+POST localhost:8080/register
+```
+Authorization: `-`
+
+Form Body: `x-www-form-urlencoded`
+```bash
+fullname: <string>
+username: <string>
+password: <string>
+```
+
+<hr>
+
 ### Create user
 ```http
 POST localhost:8080/user/create
