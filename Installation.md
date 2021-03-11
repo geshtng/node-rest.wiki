@@ -35,3 +35,14 @@ $ node main.js
     # Stop
     $ make stop
     ```
+<br><br>
+To create first admin account, you can call this API
+```HTTP
+POST localhost:8080/generate_default_admin
+```
+Then you have admin account with this data:
+```
+fullname: Admin
+username: admin
+password: password
+```
